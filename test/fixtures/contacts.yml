@@ -1,0 +1,11 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  name: MyString
+  dob: 2026-03-02 21:59:47
+  email: MyString
+
+two:
+  name: MyString
+  dob: 2026-03-02 21:59:47
+  email: MyString

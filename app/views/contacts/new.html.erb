@@ -1,0 +1,36 @@
+<h1>Nuevo Contacto</h1>
+
+<%= form_with model: @contact do |f| %>
+
+  <div>
+    <%= f.label :name %>
+    <%= f.text_field :name %>
+  </div>
+
+  <div>
+    <%= f.label :dob %>
+    <%= f.date_field :dob %>
+  </div>
+
+  <div>
+    <%= f.label :email %>
+    <%= f.email_field :email %>
+  </div>
+
+  <h3>Teléfonos</h3>
+
+  <%= f.fields_for :phones do |phone_form| %>
+    <div>
+      <%= phone_form.label :phone_type %>
+      <%= phone_form.select :phone_type, ['landline', 'mobile'] %>
+
+      <%= phone_form.label :number %>
+      <%= phone_form.text_field :number %>
+    </div>
+  <% end %>
+
+  <div>
+    <%= f.submit "Guardar" %>
+  </div>
+
+<% end %>

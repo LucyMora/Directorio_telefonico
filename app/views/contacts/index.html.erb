@@ -1,0 +1,13 @@
+<h1>Contactos</h1>
+
+<%= link_to "Nuevo contacto", new_contact_path %>
+
+<ul>
+  <% @contacts.each do |contact| %>
+    <li>
+      <strong><%= contact.name %></strong> -
+      <%= contact.email %> -
+      Edad: <%= contact.age %>
+    </li>
+  <% end %>
+</ul>
